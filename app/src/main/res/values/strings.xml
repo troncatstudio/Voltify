@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">Voltify</string>
+    <string name="app_tagline">ESP32 Power Controller</string>
+
+    <!-- Connection & Header -->
+    <string name="action_connect">Connect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_connecting">Finding..</string>
+    <string name="status_disconnected">Offline</string>
+    <string name="cd_app_icon">Voltify app icon</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_back">Navigate back</string>
+
+    <!-- Quick Controls Card -->
+    <string name="label_display">Display</string>
+    <string name="label_output">Output</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+    <string name="mode_cc">CC</string>
+    <string name="mode_cv">CV</string>
+    <string name="mode_idle">-</string>
+    <string name="cd_display_toggle">Toggle display power</string>
+    <string name="cd_output_toggle">Toggle power output</string>
+
+    <!-- Section 1: Telemetry -->
+    <string name="metric_current_volt">Voltage</string>
+    <string name="metric_current_amp">Current</string>
+    <string name="metric_current_watt">Power</string>
+    <string name="metric_current_energy">Energy</string>
+    <string name="label_set_v">SET</string>
+    <string name="label_set_a">SET</string>
+    <string name="unit_volt">V</string>
+    <string name="unit_amp">A</string>
+    <string name="unit_watt">W</string>
+    <string name="unit_wh">Wh</string>
+    <string name="unit_seconds">S</string>
+
+    <!-- Flippable Card -->
+    <string name="tab_parameter">Control</string>
+    <string name="tab_live_graph">Graph</string>
+    <string name="cd_flip_card">Flip card between Parameter and Live Graph</string>
+    <string name="label_set_volt">Set Volt</string>
+    <string name="label_set_amp">Set Amp</string>
+    <string name="option_min_amp">Min Amp</string>
+    <string name="option_max_amp">Max Amp</string>
+    <string name="label_protection_voltage">Protection Volt</string>
+    <string name="label_shutdown">Shutdown Method</string>
+    <string name="shutdown_timer">Timer</string>
+    <string name="shutdown_trigger_timer">Trigger Timer</string>
+    <string name="shutdown_energy">Energy</string>
+    <string name="action_send">Set</string>
+    <string name="graph_live_volt">Live Voltage</string>
+    <string name="graph_live_amp">Live Current</string>
+    <string name="graph_live_watt">Live Power</string>
+    <string name="toggle_watt">Watt</string>
+    <string name="graph_waiting_data">Waiting for device..</string>
+
+    <!-- Section 2: Memory Presets -->
+    <string name="section_memory_title">Memory Presets</string>
+    <string name="section_memory_hint">Tap to send · Long press to edit</string>
+    <string name="dialog_edit_memory_title">Edit Memory Preset</string>
+    <string name="label_button_name">Button Name</string>
+    <string name="label_button_icon">Button Icon</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_bluetooth_section"> Connect Option</string>
+    <string name="label_device_mac">Device MAC Address</string>
+    <string name="hint_device_mac">AA:BB:CC:DD:EE:FF</string>
+    <string name="action_save_mac">Save MAC</string>
+    <string name="action_pick_device">Scan BLE Devices</string>
+    <string name="settings_feedback_section">Audio Feedback</string>
+    <string name="label_sound_feedback">Button Sound Feedback</string>
+    <string name="desc_sound_feedback">Play tactile click tones on control presses</string>
+    <string name="settings_theme_section">App Theme</string>
+    <string name="settings_theme_subtitle">Choose your preferred benchtop visual style</string>
+    <string name="settings_about_section">About Voltify</string>
+    <string name="about_app_name_label">App Name</string>
+    <string name="about_developer_label">Developer</string>
+    <string name="about_developer_value">Pollob Sharma</string>
+    <string name="about_website_label">Website</string>
+    <string name="about_website_value">https://facebook.com/pollob.ks</string>
+    <string name="about_phone_label">Phone Number</string>
+    <string name="about_phone_value">+880 1734-662465</string>
+    <string name="dialog_pick_device_title">Select BLE Device</string>
+    <string name="label_paired_devices">Paired BLE Devices</string>
+    <string name="label_ble_devices">Nearby BLE Devices</string>
+    <string name="action_scan_ble">Scan BLE</string>
+    <string name="action_stop_scan">Stop Scan</string>
+    <string name="msg_no_devices">No devices found yet. Pair your ESP32 or tap Scan BLE.</string>
+    <string name="msg_mac_saved">MAC address saved for direct connect</string>
+    <string name="msg_invalid_mac">Enter a valid MAC address (e.g. AA:BB:CC:DD:EE:FF)</string>
+    <string name="msg_permission_required">Bluetooth and Location permissions are required to connect</string>
+    <string name="msg_bluetooth_disabled">Please enable Bluetooth on your device</string>
+    <string name="msg_no_mac_configured">Set a MAC address in Settings or choose a device to connect</string>
+</resources>

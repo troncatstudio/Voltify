@@ -1,0 +1,231 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Dark metallic rounded card background -->
+    <path
+        android:pathData="M 128,16 H 384 A 112,112 0 0,1 496,128 V 384 A 112,112 0 0,1 384,496 H 128 A 112,112 0 0,1 16,384 V 128 A 112,112 0 0,1 128,16 Z"
+        android:strokeWidth="6">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="16"
+                android:startY="16"
+                android:endX="496"
+                android:endY="496"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FF1E3046" />
+                <item android:offset="0.5" android:color="#FF121E2D" />
+                <item android:offset="1.0" android:color="#FF0B131E" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="16"
+                android:startY="16"
+                android:endX="496"
+                android:endY="496"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#CC4A6482" />
+                <item android:offset="0.5" android:color="#801F3044" />
+                <item android:offset="1.0" android:color="#E60D1622" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle top glass sheen -->
+    <path
+        android:fillColor="#08FFFFFF"
+        android:pathData="M 128,19 L 384,19 C 430,19 468,45 485,85 C 390,140 220,160 19,140 L 19,128 C 19,68 68,19 128,19 Z" />
+
+    <!-- Top-right glowing lightning bolt badge -->
+    <group android:translateX="362" android:translateY="68">
+        <path
+            android:fillColor="#990F1C2A"
+            android:strokeColor="#5938BDF8"
+            android:strokeWidth="2"
+            android:pathData="M 2,48 a 46,46 0 1,0 92,0 a 46,46 0 1,0 -92,0 Z" />
+        <path
+            android:strokeColor="#4038BDF8"
+            android:strokeWidth="9"
+            android:strokeLineJoin="round"
+            android:pathData="M 54,14 L 24,52 L 46,52 L 40,82 L 72,42 L 50,42 Z" />
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="1.5"
+            android:strokeLineJoin="round"
+            android:pathData="M 54,14 L 24,52 L 46,52 L 40,82 L 72,42 L 50,42 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="24"
+                    android:startY="14"
+                    android:endX="72"
+                    android:endY="82"
+                    android:type="linear">
+                    <item android:offset="0.0" android:color="#FFFDE047" />
+                    <item android:offset="0.5" android:color="#FF38BDF8" />
+                    <item android:offset="1.0" android:color="#FF4ADE80" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Cyan 7-segment 12.0V readout -->
+    <group android:translateX="64" android:translateY="72">
+        <!-- Ghost 8 background segment -->
+        <path
+            android:fillColor="#8C243447"
+            android:pathData="M 10,0 L 34,0 L 38,4 L 34,8 L 10,8 L 6,4 Z M 10,38 L 34,38 L 38,42 L 34,46 L 10,46 L 6,42 Z M 10,76 L 34,76 L 38,80 L 34,84 L 10,84 L 6,80 Z M 0,10 L 4,6 L 8,10 L 8,36 L 4,40 L 0,36 Z M 36,10 L 40,6 L 44,10 L 44,36 L 40,40 L 36,36 Z M 0,48 L 4,44 L 8,48 L 8,74 L 4,78 L 0,74 Z M 36,48 L 40,44 L 44,48 L 44,74 L 40,78 L 36,74 Z" />
+
+        <!-- Soft cyan glow layer -->
+        <path
+            android:strokeColor="#385CE1E6"
+            android:strokeWidth="6"
+            android:strokeLineJoin="round"
+            android:pathData="M 46,10 L 50,6 L 54,10 L 54,36 L 50,40 L 46,36 Z M 46,48 L 50,44 L 54,48 L 54,74 L 50,78 L 46,74 Z M 72,0 L 96,0 L 100,4 L 96,8 L 72,8 L 68,4 Z M 98,10 L 102,6 L 106,10 L 106,36 L 102,40 L 98,36 Z M 72,38 L 96,38 L 100,42 L 96,46 L 72,46 L 68,42 Z M 62,48 L 66,44 L 70,48 L 70,74 L 66,78 L 62,74 Z M 72,76 L 96,76 L 100,80 L 96,84 L 72,84 L 68,80 Z M 117,79 a 5,5 0 1,0 10,0 a 5,5 0 1,0 -10,0 Z M 146,0 L 170,0 L 174,4 L 170,8 L 146,8 L 142,4 Z M 136,10 L 140,6 L 144,10 L 144,36 L 140,40 L 136,36 Z M 172,10 L 176,6 L 180,10 L 180,36 L 176,40 L 172,36 Z M 136,48 L 140,44 L 144,48 L 144,74 L 140,78 L 136,74 Z M 172,48 L 176,44 L 180,48 L 180,74 L 176,78 L 172,74 Z M 146,76 L 170,76 L 174,80 L 170,84 L 146,84 L 142,80 Z M 193,32 L 202.5,32 L 217,71.5 L 231.5,32 L 241,32 L 221.5,84 L 212.5,84 Z" />
+
+        <!-- Crisp 12.0V segments & V -->
+        <path
+            android:fillColor="#FF5CE1E6"
+            android:pathData="M 46,10 L 50,6 L 54,10 L 54,36 L 50,40 L 46,36 Z M 46,48 L 50,44 L 54,48 L 54,74 L 50,78 L 46,74 Z M 72,0 L 96,0 L 100,4 L 96,8 L 72,8 L 68,4 Z M 98,10 L 102,6 L 106,10 L 106,36 L 102,40 L 98,36 Z M 72,38 L 96,38 L 100,42 L 96,46 L 72,46 L 68,42 Z M 62,48 L 66,44 L 70,48 L 70,74 L 66,78 L 62,74 Z M 72,76 L 96,76 L 100,80 L 96,84 L 72,84 L 68,80 Z M 117,79 a 5,5 0 1,0 10,0 a 5,5 0 1,0 -10,0 Z M 146,0 L 170,0 L 174,4 L 170,8 L 146,8 L 142,4 Z M 136,10 L 140,6 L 144,10 L 144,36 L 140,40 L 136,36 Z M 172,10 L 176,6 L 180,10 L 180,36 L 176,40 L 172,36 Z M 136,48 L 140,44 L 144,48 L 144,74 L 140,78 L 136,74 Z M 172,48 L 176,44 L 180,48 L 180,74 L 176,78 L 172,74 Z M 146,76 L 170,76 L 174,80 L 170,84 L 146,84 L 142,80 Z M 193,32 L 202.5,32 L 217,71.5 L 231.5,32 L 241,32 L 221.5,84 L 212.5,84 Z" />
+    </group>
+
+    <!-- Green 7-segment 3.00A readout -->
+    <group android:translateX="74" android:translateY="184">
+        <!-- Soft green glow layer -->
+        <path
+            android:strokeColor="#384ADE80"
+            android:strokeWidth="6"
+            android:strokeLineJoin="round"
+            android:pathData="M 10,0 L 34,0 L 38,4 L 34,8 L 10,8 L 6,4 Z M 36,10 L 40,6 L 44,10 L 44,36 L 40,40 L 36,36 Z M 10,38 L 34,38 L 38,42 L 34,46 L 10,46 L 6,42 Z M 36,48 L 40,44 L 44,48 L 44,74 L 40,78 L 36,74 Z M 10,76 L 34,76 L 38,80 L 34,84 L 10,84 L 6,80 Z M 55,79 a 5,5 0 1,0 10,0 a 5,5 0 1,0 -10,0 Z M 84,0 L 108,0 L 112,4 L 108,8 L 84,8 L 80,4 Z M 74,10 L 78,6 L 82,10 L 82,36 L 78,40 L 74,36 Z M 110,10 L 114,6 L 118,10 L 118,36 L 114,40 L 110,36 Z M 74,48 L 78,44 L 82,48 L 82,74 L 78,78 L 74,74 Z M 110,48 L 114,44 L 118,48 L 118,74 L 114,78 L 110,74 Z M 84,76 L 108,76 L 112,80 L 108,84 L 84,84 L 80,80 Z M 140,0 L 164,0 L 168,4 L 164,8 L 140,8 L 136,4 Z M 130,10 L 134,6 L 138,10 L 138,36 L 134,40 L 130,36 Z M 166,10 L 170,6 L 174,10 L 174,36 L 170,40 L 166,36 Z M 130,48 L 134,44 L 138,48 L 138,74 L 134,78 L 130,74 Z M 166,48 L 170,44 L 174,48 L 174,74 L 170,78 L 166,74 Z M 140,76 L 164,76 L 168,80 L 164,84 L 140,84 L 136,80 Z M 205.5,32 L 214.5,32 L 234,84 L 224.5,84 L 219.5,70 L 200.5,70 L 195.5,84 L 186,84 Z" />
+
+        <!-- Crisp 3.00A segments & A -->
+        <path
+            android:fillColor="#FF4ADE80"
+            android:fillType="evenOdd"
+            android:pathData="M 10,0 L 34,0 L 38,4 L 34,8 L 10,8 L 6,4 Z M 36,10 L 40,6 L 44,10 L 44,36 L 40,40 L 36,36 Z M 10,38 L 34,38 L 38,42 L 34,46 L 10,46 L 6,42 Z M 36,48 L 40,44 L 44,48 L 44,74 L 40,78 L 36,74 Z M 10,76 L 34,76 L 38,80 L 34,84 L 10,84 L 6,80 Z M 55,79 a 5,5 0 1,0 10,0 a 5,5 0 1,0 -10,0 Z M 84,0 L 108,0 L 112,4 L 108,8 L 84,8 L 80,4 Z M 74,10 L 78,6 L 82,10 L 82,36 L 78,40 L 74,36 Z M 110,10 L 114,6 L 118,10 L 118,36 L 114,40 L 110,36 Z M 74,48 L 78,44 L 82,48 L 82,74 L 78,78 L 74,74 Z M 110,48 L 114,44 L 118,48 L 118,74 L 114,78 L 110,74 Z M 84,76 L 108,76 L 112,80 L 108,84 L 84,84 L 80,80 Z M 140,0 L 164,0 L 168,4 L 164,8 L 140,8 L 136,4 Z M 130,10 L 134,6 L 138,10 L 138,36 L 134,40 L 130,36 Z M 166,10 L 170,6 L 174,10 L 174,36 L 170,40 L 166,36 Z M 130,48 L 134,44 L 138,48 L 138,74 L 134,78 L 130,74 Z M 166,48 L 170,44 L 174,48 L 174,74 L 170,78 L 166,74 Z M 140,76 L 164,76 L 168,80 L 164,84 L 140,84 L 136,80 Z M 205.5,32 L 214.5,32 L 234,84 L 224.5,84 L 219.5,70 L 200.5,70 L 195.5,84 L 186,84 Z M 210,43.5 L 203.2,62.5 L 216.8,62.5 Z" />
+    </group>
+
+    <!-- Bottom-left glowing cyan pulse waveform -->
+    <group android:translateX="56" android:translateY="336">
+        <path
+            android:strokeColor="#3338BDF8"
+            android:strokeWidth="1.5"
+            android:pathData="M 0,54 L 210,54" />
+        <path
+            android:strokeColor="#3838BDF8"
+            android:strokeWidth="12"
+            android:strokeLineCap="round"
+            android:pathData="M 0,54 Q 26,54 42,20 T 84,54 T 126,54 T 168,54 T 210,54" />
+        <path
+            android:strokeWidth="6"
+            android:strokeLineCap="round"
+            android:pathData="M 0,54 Q 26,54 42,20 T 84,54 T 126,54 T 168,54 T 210,54">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:startX="0"
+                    android:startY="54"
+                    android:endX="210"
+                    android:endY="54"
+                    android:type="linear">
+                    <item android:offset="0.0" android:color="#0038BDF8" />
+                    <item android:offset="0.2" android:color="#CC38BDF8" />
+                    <item android:offset="0.5" android:color="#FF67E8F9" />
+                    <item android:offset="0.8" android:color="#CC38BDF8" />
+                    <item android:offset="1.0" android:color="#0038BDF8" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Bottom-right rotary dial knob -->
+    <group android:translateX="364" android:translateY="376">
+        <!-- Inactive dial track arc -->
+        <path
+            android:strokeColor="#FF2A3A4A"
+            android:strokeWidth="8"
+            android:strokeLineCap="round"
+            android:pathData="M -62,62 A 88,88 0 1,1 62,62" />
+        <!-- Soft glow behind active arc -->
+        <path
+            android:strokeColor="#3838BDF8"
+            android:strokeWidth="15"
+            android:strokeLineCap="round"
+            android:pathData="M -62,62 A 88,88 0 0,1 62,-62" />
+        <!-- Active blue-to-cyan-to-green dial arc -->
+        <path
+            android:strokeWidth="8"
+            android:strokeLineCap="round"
+            android:pathData="M -62,62 A 88,88 0 0,1 62,-62">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:startX="-62"
+                    android:startY="62"
+                    android:endX="62"
+                    android:endY="-62"
+                    android:type="linear">
+                    <item android:offset="0.0" android:color="#FF3B82F6" />
+                    <item android:offset="0.5" android:color="#FF38BDF8" />
+                    <item android:offset="1.0" android:color="#FF4ADE80" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- Soft drop shadow -->
+        <path
+            android:fillColor="#4005080D"
+            android:pathData="M -68,8 a 72,72 0 1,0 144,0 a 72,72 0 1,0 -144,0 Z" />
+        <path
+            android:fillColor="#8805080D"
+            android:pathData="M -62,8 a 66,66 0 1,0 132,0 a 66,66 0 1,0 -132,0 Z" />
+        <!-- Knob outer bevel -->
+        <path
+            android:pathData="M -66,0 a 66,66 0 1,0 132,0 a 66,66 0 1,0 -132,0 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="-66"
+                    android:startY="-66"
+                    android:endX="66"
+                    android:endY="66"
+                    android:type="linear">
+                    <item android:offset="0.0" android:color="#FF384759" />
+                    <item android:offset="1.0" android:color="#FF151D26" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- Knob inner face -->
+        <path
+            android:strokeColor="#FF0D141C"
+            android:strokeWidth="2"
+            android:pathData="M -56,0 a 56,56 0 1,0 112,0 a 56,56 0 1,0 -112,0 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="-56"
+                    android:startY="-56"
+                    android:endX="56"
+                    android:endY="56"
+                    android:type="linear">
+                    <item android:offset="0.0" android:color="#FF2A3644" />
+                    <item android:offset="1.0" android:color="#FF121922" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- Subtle top specular highlight -->
+        <path
+            android:strokeColor="#804D647D"
+            android:strokeWidth="1.5"
+            android:pathData="M -52,-18 A 56,56 0 0,1 52,-18" />
+        <!-- Cyan indicator notch glow + core -->
+        <path
+            android:strokeColor="#4867E8F9"
+            android:strokeWidth="12"
+            android:strokeLineCap="round"
+            android:pathData="M 20,-20 L 38,-38" />
+        <path
+            android:strokeColor="#FF67E8F9"
+            android:strokeWidth="6"
+            android:strokeLineCap="round"
+            android:pathData="M 20,-20 L 38,-38" />
+    </group>
+</vector>

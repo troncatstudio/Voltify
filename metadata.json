@@ -1,0 +1,6 @@
+{
+  "name": "Voltify",
+  "description": "Bluetooth & BLE controller and live telemetry monitor for ESP32 smart DC power supplies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
